@@ -1,0 +1,12 @@
+
+> nirholas-nexus-c2@2.0.0 build /Users/moe/Documents/nirholas/ui/nirholas-nexus-c2
+> next build
+
+⨯ Another next build process is already running.
+
+  This could be:
+  - A next build still in progress
+  - A previous build that didn't exit cleanly
+
+  Suggestion: Wait for the build to complete.
+ ELIFECYCLE  Command failed with exit code 1.

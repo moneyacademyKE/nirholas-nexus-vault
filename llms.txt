@@ -1,0 +1,36 @@
+# Nirholas Monorepo Context Map
+
+This is an automated map of the primary 7-Pillar architecture.
+
+## Pillar: brains/
+- **lyra-intel**: Directory module.
+
+## Pillar: tools/
+- **UCAI**: Directory module.
+- **bnbchain-mcp**: Directory module.
+- **claude-code-explorer-mcp**: Directory module.
+- **github-to-mcp**: Directory module.
+- **intent-dispatcher**: Directory module.
+- **lyra-intel-mcp**: Directory module.
+- **paste-markets-mcp**: Directory module.
+- **solana-mcp-toolkit**: Directory module.
+- **ton-mcp**: Directory module.
+- **universal-crypto-mcp**: Directory module.
+
+## Pillar: data/
+- **ai-agents-library**: Directory module.
+
+## Pillar: ui/
+- **LooK**: Directory module.
+- **bnb-chain-toolkit**: Directory module.
+- **crypto-dashboard**: Directory module.
+- **free-crypto-news**: Directory module.
+- **llms-forge**: Directory module.
+- **lyra-registry**: Directory module.
+- **paste-markets**: Directory module.
+
+## Pillar: infra/
+- **x402-deploy**: Directory module.
+
+## Pillar: docs/
+- **task-queue-system**: Directory module.

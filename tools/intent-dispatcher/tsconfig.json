@@ -1,0 +1,20 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "Node16",
+    "moduleResolution": "Node16",
+    "outDir": "./dist",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "declaration": true,
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["../../universal-crypto-mcp/src/*"]
+    },
+    "rootDir": "../../"
+  },
+  "include": ["src/**/*", "../../universal-crypto-mcp/src/**/*"],
+  "exclude": ["node_modules", "dist"]
+}

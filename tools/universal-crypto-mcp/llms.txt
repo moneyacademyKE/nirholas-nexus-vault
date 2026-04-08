@@ -1,0 +1,15 @@
+# universal-crypto-mcp
+
+> Universal MCP server for AI agents to interact with crypto ecosystems. 
+> 
+> **Important Architectural Note**: As of the recent Ecosystem Audit, deeply chain-specific logic has been extracted into specialized toolkits. 
+> - For **EVM/Ethereum** specific wallets and tools: Use `ethereum-wallet-toolkit`.
+> - For **BNB/BSC** specific defi tools: Use `bnb-chain-toolkit`.
+> 
+> The Universal MCP remains the primary routing nexus and standard general interface.
+
+## Links
+
+- Repository: https://github.com/nirholas/universal-crypto-mcp
+- Author: https://github.com/nirholas
+- Full documentation: https://raw.githubusercontent.com/nirholas/universal-crypto-mcp/main/llms-full.txt

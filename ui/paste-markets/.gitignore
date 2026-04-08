@@ -1,0 +1,25 @@
+node_modules/
+dist/
+.next/
+*.sqlite
+*.sqlite3
+*.sqlite-shm
+*.sqlite-wal
+.env
+.env.local
+.env.*
+!.env.example
+.vercel
+.vercel/
+.tls/
+.env*.local
+
+# Rust / Anchor build artifacts
+**/target/
+
+# Solana keypair files (never commit wallets)
+*.keypair
+*-keypair.json
+test-ledger/
+# http://tofix.md/
+tofix.md

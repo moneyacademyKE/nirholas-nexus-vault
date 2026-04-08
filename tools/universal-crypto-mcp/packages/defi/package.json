@@ -1,0 +1,64 @@
+{
+  "name": "@nirholas/crypto-defi",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DeFi protocols and on-chain tools - 60+ networks, DEX aggregation, lending, staking",
+  "workspaces": [
+    "shared",
+    "sperax",
+    "bnb-chain",
+    "protocols",
+    "protocols/curve-mcp",
+    "protocols/compound-v3-mcp",
+    "protocols/lido-mcp",
+    "protocols/gmx-v2-mcp",
+    "protocols/yearn-mcp",
+    "layer2",
+    "layer2/arbitrum-mcp",
+    "layer2/optimism-mcp",
+    "layer2/polygon-zkevm-mcp",
+    "layer2/base-chain-mcp",
+    "chain-tools",
+    "agents"
+  ],
+  "scripts": {
+    "build": "pnpm -r build",
+    "dev": "pnpm -r dev",
+    "test": "pnpm -r test",
+    "lint": "pnpm -r lint"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nirholas/universal-crypto-mcp",
+    "directory": "packages/defi"
+  },
+  "license": "Apache-2.0",
+  "keywords": [
+    "mcp",
+    "crypto",
+    "defi",
+    "evm",
+    "ethereum",
+    "bnb",
+    "polygon",
+    "arbitrum",
+    "optimism",
+    "base"
+  ],
+  "author": {
+    "name": "nich",
+    "url": "https://github.com/nirholas",
+    "twitter": "https://x.com/nichxbt"
+  },
+  "funding": {
+    "type": "github",
+    "url": "https://github.com/sponsors/nirholas"
+  },
+  "contributors": [
+    {
+      "name": "nich",
+      "url": "https://github.com/nirholas",
+      "twitter": "https://x.com/nichxbt"
+    }
+  ]
+}

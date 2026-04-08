@@ -1,0 +1,53 @@
+{
+  "name": "@universal-crypto-mcp/wallets",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Wallet management toolkits - EVM and Solana for Universal Crypto MCP",
+  "workspaces": [
+    "shared",
+    "evm",
+    "solana",
+    "ens-domains-mcp",
+    "walletconnect-mcp",
+    "safe-gnosis-mcp"
+  ],
+  "scripts": {
+    "build": "pnpm -r build",
+    "build:shared": "pnpm --filter @universal-crypto-mcp/wallets-shared build",
+    "build:evm": "pnpm --filter @universal-crypto-mcp/wallet-evm build",
+    "build:solana": "pnpm --filter @universal-crypto-mcp/wallet-solana build",
+    "dev": "pnpm -r dev",
+    "test": "pnpm -r test",
+    "lint": "pnpm -r lint"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nirholas/universal-crypto-mcp",
+    "directory": "packages/wallets"
+  },
+  "license": "Apache-2.0",
+  "keywords": [
+    "mcp",
+    "crypto",
+    "wallet",
+    "evm",
+    "ethereum",
+    "solana"
+  ],
+  "author": {
+    "name": "nich",
+    "url": "https://github.com/nirholas",
+    "twitter": "https://x.com/nichxbt"
+  },
+  "funding": {
+    "type": "github",
+    "url": "https://github.com/sponsors/nirholas"
+  },
+  "contributors": [
+    {
+      "name": "nich",
+      "url": "https://github.com/nirholas",
+      "twitter": "https://x.com/nichxbt"
+    }
+  ]
+}

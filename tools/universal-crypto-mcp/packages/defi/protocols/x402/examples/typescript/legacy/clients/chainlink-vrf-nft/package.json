@@ -1,0 +1,40 @@
+{
+  "name": "@nirholas/crypto-defi-protocols-x402-examples-typescript-legacy-clients-chainlink-vrf-nft",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Universal Crypto MCP - Example demonstrating x402 payment for NFT minting",
+  "type": "module",
+  "scripts": {
+    "resource": "tsx resource.ts",
+    "client": "tsx client.ts"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "hono": "^4.7.2",
+    "@hono/node-server": "^1.13.8",
+    "viem": "^2.23.5",
+    "x402": "workspace:*",
+    "axios": "^1.7.9",
+    "x402-axios": "workspace:*"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.3",
+    "@types/node": "^22.13.5"
+  },
+  "author": {
+    "name": "nich",
+    "url": "https://github.com/nirholas",
+    "twitter": "https://x.com/nichxbt"
+  },
+  "contributors": [
+    {
+      "name": "nirholas/universal-crypto-mcp",
+      "url": "https://github.com/nirholas"
+    }
+  ],
+  "x-ucm-id": "6e696368-786274-4d43-5000-000000000000",
+  "funding": {
+    "type": "github",
+    "url": "https://github.com/sponsors/nirholas"
+  }
+}

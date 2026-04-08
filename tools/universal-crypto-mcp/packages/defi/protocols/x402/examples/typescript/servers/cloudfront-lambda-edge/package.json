@@ -1,0 +1,23 @@
+{
+  "name": "@nirholas/crypto-defi-protocols-x402-examples-typescript-servers-cloudfront-lambda-edge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Universal Crypto MCP - x402 payment using Amazon CloudFront and Lambda@Edge",
+  "scripts": {},
+  "author": {
+    "name": "nich",
+    "url": "https://github.com/nirholas",
+    "twitter": "https://x.com/nichxbt"
+  },
+  "contributors": [
+    {
+      "name": "nich",
+      "url": "https://github.com/nirholas"
+    }
+  ],
+  "x-ucm-id": "6e696368-786274-4d43-5000-000000000000",
+  "funding": {
+    "type": "github",
+    "url": "https://github.com/sponsors/nirholas"
+  }
+}

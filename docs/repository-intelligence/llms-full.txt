@@ -1,0 +1,22 @@
+# lyra-intel
+
+> Lyra Intel is a lean reasoning engine designed for the Nirholas monorepo. It operates as the "Brain" of the ecosystem, focusing exclusively on Strategy and Reasoning.
+
+## Overview
+
+Lyra Intel follows a strict "Instruction-as-Value" pattern. It does not execute tools directly; instead, it evaluates context and emits **Intent** values. These values are then dispatched by the `intent-dispatcher` to specialized MCP toolsets (EVM, GitHub, Crypto Data).
+
+### Core Components
+- **Core Engine**: A thin orchestrator transforming context into codebase values.
+- **Intent Agent**: A pure-data reasoning agent that yields tactical instructions.
+- **Schema**: Immutable data contracts for intents and results.
+
+## Repository
+
+- URL: https://github.com/nirholas/lyra-intel
+- Language: Python
+- License: MIT
+- Author: nirholas
+
+---
+*Architectural State: De-complected (Phase 2).*

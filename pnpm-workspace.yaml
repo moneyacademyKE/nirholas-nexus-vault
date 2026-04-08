@@ -1,0 +1,6 @@
+packages:
+  - 'brains/*'
+  - 'tools/*'
+  - 'data/*'
+  - 'ui/*'
+  - 'infra/*'

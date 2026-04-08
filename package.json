@@ -1,0 +1,16 @@
+{
+  "name": "nirholas-nexus",
+  "private": true,
+  "description": "The unified monorepo for the Nirholas AI-Agent ecosystem (7 Pillars).",
+  "scripts": {
+    "start": "pnpm -r start",
+    "build": "pnpm -r build",
+    "build:context": "node scripts/build-context.js",
+    "test": "pnpm -r test",
+    "dev": "pnpm -r dev"
+  },
+  "devDependencies": {
+    "turbo": "latest"
+  },
+  "packageManager": "pnpm@10.32.1"
+}

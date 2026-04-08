@@ -1,0 +1,38 @@
+#!/usr/bin/env python3
+"""
+Lyra Intel - Launch Enhanced Dashboard
+"""
+
+import sys
+from pathlib import Path
+
+# Add src to path
+sys.path.insert(0, str(Path(__file__).parent))
+
+from src.api.enhanced_server import EnhancedAPIServer
+
+if __name__ == "__main__":
+    print("""
+╔══════════════════════════════════════════════════════════════╗
+║                                                              ║
+║              🔮 LYRA INTEL DASHBOARD v2.0                   ║
+║         Enterprise Code Intelligence Platform               ║
+║                                                              ║
+╚══════════════════════════════════════════════════════════════╝
+
+Features:
+  ✓ GitHub URL Import & Analysis
+  ✓ Real-time Progress Tracking
+  ✓ 100+ Intelligence Features
+  ✓ Interactive Visualizations
+  ✓ Security Scanning
+  ✓ Knowledge Graph
+  ✓ AI-Powered Insights
+  ✓ Performance Profiling
+  ✓ And much more...
+
+Starting server...
+""")
+    
+    server = EnhancedAPIServer(host="127.0.0.1", port=3004)
+    server.start()

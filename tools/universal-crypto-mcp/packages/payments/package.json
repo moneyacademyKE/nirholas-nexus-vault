@@ -1,0 +1,49 @@
+{
+  "name": "@nirholas/crypto-payments",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Payment infrastructure - x402 protocol, USDC transfers, stablecoin tools",
+  "workspaces": [
+    "shared",
+    "x402",
+    "x402-protocol",
+    "x402-ecosystem",
+    "x402-stablecoin"
+  ],
+  "scripts": {
+    "build": "pnpm -r build",
+    "dev": "pnpm -r dev",
+    "test": "pnpm -r test",
+    "lint": "pnpm -r lint"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nirholas/universal-crypto-mcp",
+    "directory": "packages/payments"
+  },
+  "license": "Apache-2.0",
+  "keywords": [
+    "mcp",
+    "crypto",
+    "payments",
+    "x402",
+    "usdc",
+    "stablecoin"
+  ],
+  "author": {
+    "name": "nich",
+    "url": "https://github.com/nirholas",
+    "twitter": "https://x.com/nichxbt"
+  },
+  "funding": {
+    "type": "github",
+    "url": "https://github.com/sponsors/nirholas"
+  },
+  "contributors": [
+    {
+      "name": "nich",
+      "url": "https://github.com/nirholas",
+      "twitter": "https://x.com/nichxbt"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+
+> nirholas-nexus@ build /Users/moe/Documents/nirholas
+> pnpm -r build
+
+Scope: 11 of 12 workspace projects
+tools/claude-code-explorer-mcp build$ tsc
+data/ai-agents-library build$ bun scripts/commands/build.ts
+tools/intent-dispatcher build$ tsc
+tools/github-to-mcp build$ pnpm -r build
+data/ai-agents-library build: ============================================ 开始构建流程 ============================================
+data/ai-agents-library build: ◐ ⚡ 构建 Agent Schema v1
+data/ai-agents-library build: ✔ 📝 Write file /Users/moe/Documents/nirholas/data/ai-agents-library/schema/speraxAgentSchema_v1.json
+data/ai-agents-library build: ✔ 📝 Write file /Users/moe/Documents/nirholas/data/ai-agents-library/public/schema/speraxAgentSchema_v1.json
+data/ai-agents-library build: ✔ ✓ Schema 构建完成 v1
+data/ai-agents-library build: =========================================== 构建多语言版本 ===========================================
+data/ai-agents-library build: ◐ ⚡ 构建语言版本 en-US (1/18)
+data/ai-agents-library build: ◐ ⚡ 构建语言版本 ar (2/18)
+data/ai-agents-library build: ◐ ⚡ 构建语言版本 bg-BG (3/18)
+data/ai-agents-library build: ◐ ⚡ 构建语言版本 zh-TW (4/18)
+data/ai-agents-library build: ◐ ⚡ 构建语言版本 ru-RU (5/18)
+data/ai-agents-library build: ◐ ⚡ 构建语言版本 ja-JP (6/18)
+data/ai-agents-library build: ◐ ⚡ 构建语言版本 zh-CN (7/18)
+data/ai-agents-library build: ◐ ⚡ 构建语言版本 ko-KR (8/18)
+data/ai-agents-library build: ◐ ⚡ 构建语言版本 fr-FR (9/18)
+data/ai-agents-library build: ◐ ⚡ 构建语言版本 tr-TR (10/18)
+data/ai-agents-library build: ◐ ⚡ 构建语言版本 es-ES (11/18)
+tools/github-to-mcp build: Scope: 6 of 7 workspace projects
+tools/github-to-mcp build: packages/openapi-parser build$ tsup
+data/ai-agents-library build: ◐ ⚡ 构建语言版本 pt-BR (12/18)
+tools/github-to-mcp build: packages/openapi-parser build: sh: tsup: command not found
+tools/github-to-mcp build: /Users/moe/Documents/nirholas/tools/github-to-mcp/packages/openapi-parser:
+tools/github-to-mcp build:  ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @github-to-mcp/openapi-parser@1.0.0 build: `tsup`
+tools/github-to-mcp build: spawn ENOENT
+tools/github-to-mcp build:  WARN   Local package.json exists, but node_modules missing, did you mean to install?
+data/ai-agents-library build: ◐ ⚡ 构建语言版本 de-DE (13/18)
+data/ai-agents-library build: ◐ ⚡ 构建语言版本 it-IT (14/18)
+tools/github-to-mcp build: Failed
+/Users/moe/Documents/nirholas/tools/github-to-mcp:
+ ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  github-to-mcp-monorepo@1.0.0 build: `pnpm -r build`
+Exit status 1
+tools/lyra-intel-mcp build$ tsc
+tools/intent-dispatcher build: Done
+tools/universal-crypto-mcp build$ tsup
+data/ai-agents-library build: ◐ ⚡ 构建语言版本 nl-NL (15/18)
+ ELIFECYCLE  Command failed with exit code 1.

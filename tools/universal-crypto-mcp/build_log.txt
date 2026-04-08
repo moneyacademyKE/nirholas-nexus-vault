@@ -1,0 +1,31 @@
+
+> @nirholas/universal-crypto-mcp@1.0.0 build /Users/moe/Documents/nirholas/tools/universal-crypto-mcp
+> tsup
+
+CLI Building entry: {"lib":"src/lib.ts","index":"src/index.ts"}
+CLI Using tsconfig: tsconfig.json
+CLI tsup v8.5.1
+CLI Using tsup config: /Users/moe/Documents/nirholas/tools/universal-crypto-mcp/tsup.config.ts
+CLI Target: esnext
+CLI Cleaning output folder
+ESM Build start
+✘ [ERROR] Could not resolve "./modules/tool-marketplace/index.js"
+
+    src/lib.ts:226:7:
+      226 │ } from "./modules/tool-marketplace/index.js"
+          ╵        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+ESM Build failed
+Error: Build failed with 1 error:
+src/lib.ts:226:7: ERROR: Could not resolve "./modules/tool-marketplace/index.js"
+    at failureErrorWithLog (/Users/moe/Documents/nirholas/node_modules/.pnpm/esbuild@0.27.7/node_modules/esbuild/lib/main.js:1748:15)
+    at /Users/moe/Documents/nirholas/node_modules/.pnpm/esbuild@0.27.7/node_modules/esbuild/lib/main.js:1207:25
+    at runOnEndCallbacks (/Users/moe/Documents/nirholas/node_modules/.pnpm/esbuild@0.27.7/node_modules/esbuild/lib/main.js:1588:45)
+    at buildResponseToResult (/Users/moe/Documents/nirholas/node_modules/.pnpm/esbuild@0.27.7/node_modules/esbuild/lib/main.js:1205:7)
+    at /Users/moe/Documents/nirholas/node_modules/.pnpm/esbuild@0.27.7/node_modules/esbuild/lib/main.js:1232:16
+    at responseCallbacks.<computed> (/Users/moe/Documents/nirholas/node_modules/.pnpm/esbuild@0.27.7/node_modules/esbuild/lib/main.js:884:9)
+    at handleIncomingPacket (/Users/moe/Documents/nirholas/node_modules/.pnpm/esbuild@0.27.7/node_modules/esbuild/lib/main.js:939:12)
+    at Socket.readFromStdout (/Users/moe/Documents/nirholas/node_modules/.pnpm/esbuild@0.27.7/node_modules/esbuild/lib/main.js:862:7)
+    at Socket.emit (node:events:508:20)
+    at addChunk (node:internal/streams/readable:564:12)
+ ELIFECYCLE  Command failed with exit code 1.

@@ -1,0 +1,39 @@
+{
+  "name": "@nirholas/crypto-market-data-news-scripts-archive",
+  "version": "2.0.0",
+  "description": "Universal Crypto MCP - Archive collection and enrichment scripts for Free Crypto News",
+  "private": true,
+  "scripts": {
+    "collect": "node collect.js",
+    "collect:enhanced": "node collect-enhanced.js",
+    "migrate": "node migrate.js",
+    "stats": "node stats.js",
+    "test": "node enrich.js",
+    "market": "node market-context.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "xactions": "^1.0.0"
+  },
+  "optionalDependencies": {
+    "xactions": "^1.0.0"
+  },
+  "author": {
+    "name": "nich",
+    "url": "https://github.com/nirholas",
+    "twitter": "https://x.com/nichxbt"
+  },
+  "funding": {
+    "type": "github",
+    "url": "https://github.com/sponsors/nirholas"
+  },
+  "contributors": [
+    {
+      "name": "nich",
+      "url": "https://github.com/nirholas",
+      "twitter": "https://x.com/nichxbt"
+    }
+  ]
+}

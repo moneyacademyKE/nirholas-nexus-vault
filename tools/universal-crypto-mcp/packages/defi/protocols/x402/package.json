@@ -1,0 +1,20 @@
+{
+  "private": true,
+  "packageManager": "pnpm@10.7.0",
+  "author": {
+    "name": "nich",
+    "url": "https://github.com/nirholas",
+    "twitter": "https://x.com/nichxbt"
+  },
+  "contributors": [
+    {
+      "name": "nicholas",
+      "url": "https://github.com/nirholas"
+    }
+  ],
+  "x-ucm-id": "6e696368-786274-4d43-5000-000000000000",
+  "funding": {
+    "type": "github",
+    "url": "https://github.com/sponsors/nirholas"
+  }
+}

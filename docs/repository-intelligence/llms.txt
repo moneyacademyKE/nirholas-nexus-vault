@@ -1,0 +1,11 @@
+# lyra-intel
+
+> Lyra Intel is a lean reasoning engine designed for the Nirholas monorepo. Following Rich Hickey's principles, it separates "Thinking" (Strategy) from "Doing" (Tactics). It emits pure-data Intent values to be dispatched to specialized MCP toolsets.
+
+## Pillars
+- **Brains**: Pure reasoning via `IntentAgent`.
+- **Instruction**: Tactical execution via `intent-dispatcher`.
+
+## Links
+- Repository: https://github.com/nirholas/lyra-intel
+- Full documentation: file:///Users/moe/Documents/nirholas/brains/lyra-intel/llms-full.txt

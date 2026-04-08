@@ -1,0 +1,40 @@
+{
+  "name": "@nirholas/crypto-defi-chain-tools-crypto-news-mcp",
+  "version": "1.0.0",
+  "description": "Universal Crypto MCP - MCP server for free crypto news - use with Claude Desktop",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "free-crypto-news-mcp": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "mcp",
+    "crypto",
+    "news",
+    "claude",
+    "ai"
+  ],
+  "author": {
+    "name": "nich",
+    "url": "https://github.com/nirholas",
+    "twitter": "https://x.com/nichxbt"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "funding": {
+    "type": "github",
+    "url": "https://github.com/sponsors/nirholas"
+  },
+  "contributors": [
+    {
+      "name": "nich",
+      "url": "https://github.com/nirholas",
+      "twitter": "https://x.com/nichxbt"
+    }
+  ]
+}

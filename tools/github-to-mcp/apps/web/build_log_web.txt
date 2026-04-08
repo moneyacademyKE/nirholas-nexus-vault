@@ -1,0 +1,262 @@
+
+> @github-to-mcp/web@1.0.0 build /Users/moe/Documents/nirholas/tools/github-to-mcp/apps/web
+> next build
+
+  ▲ Next.js 14.2.4
+
+   Creating an optimized production build ...
+ ⚠ Compiled with warnings
+
+./app/playground/v2/page.tsx
+Attempted import error: 'ShareButton' is not exported from '@/components/playground' (imported as 'ShareButton').
+
+Import trace for requested module:
+./app/playground/v2/page.tsx
+
+./app/playground/v2/page.tsx
+Attempted import error: 'FirstTimeGuide' is not exported from '@/components/playground' (imported as 'FirstTimeGuide').
+
+Import trace for requested module:
+./app/playground/v2/page.tsx
+
+./app/playground/v2/page.tsx
+Attempted import error: 'TransportConfigurator' is not exported from '@/components/playground' (imported as 'TransportConfigurator').
+
+Import trace for requested module:
+./app/playground/v2/page.tsx
+
+./app/playground/v2/page.tsx
+Attempted import error: 'ConnectionStatusV2' is not exported from '@/components/playground' (imported as 'ConnectionStatus').
+
+Import trace for requested module:
+./app/playground/v2/page.tsx
+
+./app/playground/v2/page.tsx
+Attempted import error: 'CapabilityTabs' is not exported from '@/components/playground' (imported as 'CapabilityTabs').
+
+Import trace for requested module:
+./app/playground/v2/page.tsx
+
+./app/playground/v2/page.tsx
+Attempted import error: 'ToolsPanel' is not exported from '@/components/playground' (imported as 'ToolsPanel').
+
+Import trace for requested module:
+./app/playground/v2/page.tsx
+
+./app/playground/v2/page.tsx
+Attempted import error: 'EmptyStates' is not exported from '@/components/playground' (imported as 'EmptyStates').
+
+Import trace for requested module:
+./app/playground/v2/page.tsx
+
+./app/playground/v2/page.tsx
+Attempted import error: 'ResourcesPanel' is not exported from '@/components/playground' (imported as 'ResourcesPanel').
+
+Import trace for requested module:
+./app/playground/v2/page.tsx
+
+./app/playground/v2/page.tsx
+Attempted import error: 'EmptyStates' is not exported from '@/components/playground' (imported as 'EmptyStates').
+
+Import trace for requested module:
+./app/playground/v2/page.tsx
+
+./app/playground/v2/page.tsx
+Attempted import error: 'PromptsPanel' is not exported from '@/components/playground' (imported as 'PromptsPanel').
+
+Import trace for requested module:
+./app/playground/v2/page.tsx
+
+./app/playground/v2/page.tsx
+Attempted import error: 'EmptyStates' is not exported from '@/components/playground' (imported as 'EmptyStates').
+
+Import trace for requested module:
+./app/playground/v2/page.tsx
+
+./app/playground/v2/page.tsx
+Attempted import error: 'EmptyStates' is not exported from '@/components/playground' (imported as 'EmptyStates').
+
+Import trace for requested module:
+./app/playground/v2/page.tsx
+
+./app/playground/v2/page.tsx
+Attempted import error: 'ExecutionLogV2' is not exported from '@/components/playground' (imported as 'ExecutionLog').
+
+Import trace for requested module:
+./app/playground/v2/page.tsx
+
+./app/playground/v2/page.tsx
+Attempted import error: 'ExecutionLogV2' is not exported from '@/components/playground' (imported as 'ExecutionLog').
+
+Import trace for requested module:
+./app/playground/v2/page.tsx
+
+./components/Playground.tsx
+There are multiple modules with names that only differ in casing.
+This can lead to unexpected behavior when compiling on a filesystem with other case-semantic.
+Use equal casing. Compare these module identifiers:
+* javascript/auto|/Users/moe/Documents/nirholas/tools/github-to-mcp/node_modules/.pnpm/next@14.2.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/next-flight-client-module-loader.js!/Users/moe/Documents/nirholas/tools/github-to-mcp/node_modules/.pnpm/next@14.2.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js??ruleSet[1].rules[16].oneOf[6].use[1]!/Users/moe/Documents/nirholas/tools/github-to-mcp/apps/web/components/Playground.tsx|ssr
+    Used by 1 module(s), i. e.
+    javascript/auto|/Users/moe/Documents/nirholas/tools/github-to-mcp/node_modules/.pnpm/next@14.2.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/next-flight-client-module-loader.js!/Users/moe/Documents/nirholas/tools/github-to-mcp/node_modules/.pnpm/next@14.2.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js??ruleSet[1].rules[16].oneOf[6].use[1]!/Users/moe/Documents/nirholas/tools/github-to-mcp/apps/web/app/playground/page.tsx|ssr
+* javascript/auto|/Users/moe/Documents/nirholas/tools/github-to-mcp/node_modules/.pnpm/next@14.2.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/next-flight-client-module-loader.js!/Users/moe/Documents/nirholas/tools/github-to-mcp/node_modules/.pnpm/next@14.2.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js??ruleSet[1].rules[16].oneOf[6].use[1]!/Users/moe/Documents/nirholas/tools/github-to-mcp/apps/web/components/playground.tsx|ssr
+    Used by 1 module(s), i. e.
+    javascript/auto|/Users/moe/Documents/nirholas/tools/github-to-mcp/node_modules/.pnpm/next@14.2.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/next-flight-client-module-loader.js!/Users/moe/Documents/nirholas/tools/github-to-mcp/node_modules/.pnpm/next@14.2.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js??ruleSet[1].rules[16].oneOf[6].use[1]!/Users/moe/Documents/nirholas/tools/github-to-mcp/apps/web/app/playground/v2/page.tsx|ssr
+
+Import trace for requested module:
+./components/Playground.tsx
+./app/playground/page.tsx
+
+../../node_modules/.pnpm/handlebars@4.7.8/node_modules/handlebars/lib/index.js
+require.extensions is not supported by webpack. Use a loader instead.
+
+Import trace for requested module:
+../../node_modules/.pnpm/handlebars@4.7.8/node_modules/handlebars/lib/index.js
+../../packages/openapi-parser/dist/index.mjs
+./app/api/generate-openapi/route.ts
+
+../../node_modules/.pnpm/handlebars@4.7.8/node_modules/handlebars/lib/index.js
+require.extensions is not supported by webpack. Use a loader instead.
+
+Import trace for requested module:
+../../node_modules/.pnpm/handlebars@4.7.8/node_modules/handlebars/lib/index.js
+../../packages/openapi-parser/dist/index.mjs
+./app/api/generate-openapi/route.ts
+
+../../node_modules/.pnpm/handlebars@4.7.8/node_modules/handlebars/lib/index.js
+require.extensions is not supported by webpack. Use a loader instead.
+
+Import trace for requested module:
+../../node_modules/.pnpm/handlebars@4.7.8/node_modules/handlebars/lib/index.js
+../../packages/openapi-parser/dist/index.mjs
+./app/api/generate-openapi/route.ts
+
+../../packages/core/dist/index.mjs
+Critical dependency: the request of a dependency is an expression
+
+Import trace for requested module:
+../../packages/core/dist/index.mjs
+./app/api/convert/route.ts
+
+../../packages/core/dist/index.mjs
+Critical dependency: the request of a dependency is an expression
+
+Import trace for requested module:
+../../packages/core/dist/index.mjs
+./app/api/convert/route.ts
+
+ ⚠ Compiled with warnings
+
+./app/playground/v2/page.tsx
+Attempted import error: 'ShareButton' is not exported from '@/components/playground' (imported as 'ShareButton').
+
+Import trace for requested module:
+./app/playground/v2/page.tsx
+
+./app/playground/v2/page.tsx
+Attempted import error: 'FirstTimeGuide' is not exported from '@/components/playground' (imported as 'FirstTimeGuide').
+
+Import trace for requested module:
+./app/playground/v2/page.tsx
+
+./app/playground/v2/page.tsx
+Attempted import error: 'TransportConfigurator' is not exported from '@/components/playground' (imported as 'TransportConfigurator').
+
+Import trace for requested module:
+./app/playground/v2/page.tsx
+
+./app/playground/v2/page.tsx
+Attempted import error: 'ConnectionStatusV2' is not exported from '@/components/playground' (imported as 'ConnectionStatus').
+
+Import trace for requested module:
+./app/playground/v2/page.tsx
+
+./app/playground/v2/page.tsx
+Attempted import error: 'CapabilityTabs' is not exported from '@/components/playground' (imported as 'CapabilityTabs').
+
+Import trace for requested module:
+./app/playground/v2/page.tsx
+
+./app/playground/v2/page.tsx
+Attempted import error: 'ToolsPanel' is not exported from '@/components/playground' (imported as 'ToolsPanel').
+
+Import trace for requested module:
+./app/playground/v2/page.tsx
+
+./app/playground/v2/page.tsx
+Attempted import error: 'EmptyStates' is not exported from '@/components/playground' (imported as 'EmptyStates').
+
+Import trace for requested module:
+./app/playground/v2/page.tsx
+
+./app/playground/v2/page.tsx
+Attempted import error: 'ResourcesPanel' is not exported from '@/components/playground' (imported as 'ResourcesPanel').
+
+Import trace for requested module:
+./app/playground/v2/page.tsx
+
+./app/playground/v2/page.tsx
+Attempted import error: 'EmptyStates' is not exported from '@/components/playground' (imported as 'EmptyStates').
+
+Import trace for requested module:
+./app/playground/v2/page.tsx
+
+./app/playground/v2/page.tsx
+Attempted import error: 'PromptsPanel' is not exported from '@/components/playground' (imported as 'PromptsPanel').
+
+Import trace for requested module:
+./app/playground/v2/page.tsx
+
+./app/playground/v2/page.tsx
+Attempted import error: 'EmptyStates' is not exported from '@/components/playground' (imported as 'EmptyStates').
+
+Import trace for requested module:
+./app/playground/v2/page.tsx
+
+./app/playground/v2/page.tsx
+Attempted import error: 'EmptyStates' is not exported from '@/components/playground' (imported as 'EmptyStates').
+
+Import trace for requested module:
+./app/playground/v2/page.tsx
+
+./app/playground/v2/page.tsx
+Attempted import error: 'ExecutionLogV2' is not exported from '@/components/playground' (imported as 'ExecutionLog').
+
+Import trace for requested module:
+./app/playground/v2/page.tsx
+
+./app/playground/v2/page.tsx
+Attempted import error: 'ExecutionLogV2' is not exported from '@/components/playground' (imported as 'ExecutionLog').
+
+Import trace for requested module:
+./app/playground/v2/page.tsx
+
+./components/Playground.tsx
+There are multiple modules with names that only differ in casing.
+This can lead to unexpected behavior when compiling on a filesystem with other case-semantic.
+Use equal casing. Compare these module identifiers:
+* javascript/auto|/Users/moe/Documents/nirholas/tools/github-to-mcp/node_modules/.pnpm/next@14.2.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/next-flight-client-module-loader.js!/Users/moe/Documents/nirholas/tools/github-to-mcp/node_modules/.pnpm/next@14.2.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js??ruleSet[1].rules[15].oneOf[5].use[1]!/Users/moe/Documents/nirholas/tools/github-to-mcp/apps/web/components/Playground.tsx|app-pages-browser
+    Used by 1 module(s), i. e.
+    javascript/auto|/Users/moe/Documents/nirholas/tools/github-to-mcp/node_modules/.pnpm/next@14.2.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/next-flight-client-module-loader.js!/Users/moe/Documents/nirholas/tools/github-to-mcp/node_modules/.pnpm/next@14.2.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js??ruleSet[1].rules[15].oneOf[5].use[1]!/Users/moe/Documents/nirholas/tools/github-to-mcp/apps/web/app/playground/page.tsx|app-pages-browser
+* javascript/auto|/Users/moe/Documents/nirholas/tools/github-to-mcp/node_modules/.pnpm/next@14.2.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/next-flight-client-module-loader.js!/Users/moe/Documents/nirholas/tools/github-to-mcp/node_modules/.pnpm/next@14.2.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js??ruleSet[1].rules[15].oneOf[5].use[1]!/Users/moe/Documents/nirholas/tools/github-to-mcp/apps/web/components/playground.tsx|app-pages-browser
+    Used by 1 module(s), i. e.
+    javascript/auto|/Users/moe/Documents/nirholas/tools/github-to-mcp/node_modules/.pnpm/next@14.2.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/next-flight-client-module-loader.js!/Users/moe/Documents/nirholas/tools/github-to-mcp/node_modules/.pnpm/next@14.2.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js??ruleSet[1].rules[15].oneOf[5].use[1]!/Users/moe/Documents/nirholas/tools/github-to-mcp/apps/web/app/playground/v2/page.tsx|app-pages-browser
+
+Import trace for requested module:
+./components/Playground.tsx
+./app/playground/page.tsx
+
+ ✓ Compiled successfully
+   Linting and checking validity of types ...
+Failed to compile.
+
+./app/playground/v2/page.tsx:27:3
+Type error: Module '"@/components/playground"' has no exported member 'TransportConfigurator'. Did you mean to use 'import TransportConfigurator from "@/components/playground"' instead?
+
+[0m [90m 25 |[39m [90m// Playground components[39m[0m
+[0m [90m 26 |[39m [36mimport[39m {[0m
+[0m[31m[1m>[22m[39m[90m 27 |[39m   [33mTransportConfigurator[39m[33m,[39m[0m
+[0m [90m    |[39m   [31m[1m^[22m[39m[0m
+[0m [90m 28 |[39m   [33mConnectionStatusV2[39m [36mas[39m [33mConnectionStatus[39m[33m,[39m[0m
+[0m [90m 29 |[39m   [33mCapabilityTabs[39m[33m,[39m[0m
+[0m [90m 30 |[39m   [33mToolsPanel[39m[33m,[39m[0m
+ ELIFECYCLE  Command failed with exit code 1.

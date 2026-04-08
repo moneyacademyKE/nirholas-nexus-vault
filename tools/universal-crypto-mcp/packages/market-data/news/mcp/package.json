@@ -1,0 +1,50 @@
+{
+  "name": "@nirholas/free-crypto-news-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for free crypto news - use with Claude Desktop or ChatGPT Developer Mode",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "free-crypto-news-mcp": "./index.js"
+  },
+  "scripts": {
+    "start": "node http-server.js",
+    "start:http": "node http-server.js",
+    "start:stdio": "node index.js",
+    "dev": "node http-server.js"
+  },
+  "keywords": [
+    "mcp",
+    "crypto",
+    "news",
+    "claude",
+    "chatgpt",
+    "ai",
+    "developer-mode"
+  ],
+  "author": {
+    "name": "nich",
+    "url": "https://github.com/nirholas",
+    "twitter": "https://x.com/nichxbt"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nirholas/universal-crypto-mcp",
+    "directory": "packages/market-data/news/mcp"
+  },
+  "funding": {
+    "type": "github",
+    "url": "https://github.com/sponsors/nirholas"
+  },
+  "contributors": [
+    {
+      "name": "nich",
+      "url": "https://github.com/nirholas",
+      "twitter": "https://x.com/nichxbt"
+    }
+  ]
+}
